@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@chainlink/contracts": "^2.0.0"
+  }
+}
